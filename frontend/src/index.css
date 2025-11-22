@@ -1,0 +1,41 @@
+/* Basic global styles for the admin panel */
+:root{
+  --bg: #f6f7fb;
+  --card: #ffffff;
+  --muted: #6b7280;
+  --accent: #2563eb;
+}
+
+*{box-sizing:border-box}
+html,body,#root{height:100%;}
+body{
+  margin:0;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background:var(--bg);
+  color:#111827;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+nav{display:flex;gap:8px;padding:12px;background:#111827;color:#fff}
+nav button{background:transparent;border:1px solid rgba(255,255,255,0.06);color:inherit;padding:8px 12px;border-radius:6px;cursor:pointer}
+nav button:hover{opacity:0.9}
+
+main{padding:20px}
+
+.card{background:var(--card);border-radius:8px;padding:12px;box-shadow:0 1px 2px rgba(0,0,0,0.04)}
+
+h1,h2,h3{margin:8px 0}
+
+input,select,button{font-family:inherit}
+input,select{padding:8px;border:1px solid #e5e7eb;border-radius:6px}
+button{padding:8px 12px;border-radius:6px;background:var(--accent);color:#fff;border:none}
+
+/* small layout helpers */
+.container{max-width:1100px;margin:0 auto}
+
+/* mobile friendliness */
+@media (max-width:600px){
+  nav{flex-wrap:wrap}
+  .container{padding:0 12px}
+}
